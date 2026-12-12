@@ -1,7 +1,7 @@
 # React + Claude Code(Qwen4-35B-A3B) 하네스 스타터 키트
 
-> **✅ 검증 상태: .cjs 훅 2종 12개 시나리오 격리 dry-run 통과 (실제 React 앱·Claude Code 세션 연동 전)**
-> 이 저장소의 `.cjs` Hook 스크립트 2종(`post-edit-lint.cjs`, `stop-typecheck.cjs`)은 격리 환경에서 12개 시나리오 dry-run을 모두 통과했습니다. 실제 React 앱과 Claude Code 세션에 연결해 보는 단계는 아직 남아 있습니다.
+> **✅ 검증 상태: 커밋 `b4a25ef` 기준 .cjs 훅 2종 12개 시나리오 격리 dry-run 통과 (훅 안내 문구 수정 커밋 후 재검증 대기, 실제 React 앱·Claude Code 세션 연동 전)**
+> 이 저장소의 `.cjs` Hook 스크립트 2종(`post-edit-lint.cjs`, `stop-typecheck.cjs`)은 커밋 `b4a25ef` 기준으로 격리 환경에서 12개 시나리오 dry-run을 모두 통과했습니다. 설치 안내 문구를 `npm i -D eslint typescript@^5 typescript-eslint`로 맞춘 커밋은 그 뒤에 나왔으므로, 새 커밋 기준 재확인은 아직 통과 전입니다. 실제 React 앱과 Claude Code 세션에 연결해 보는 단계도 아직 남아 있습니다.
 
 ---
 

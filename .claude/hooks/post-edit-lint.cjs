@@ -16,7 +16,7 @@ if (!/\.(ts|tsx|js|jsx)$/.test(filePath)) process.exit(0);
 const binName = process.platform === "win32" ? "eslint.cmd" : "eslint";
 const binPath = path.join(process.cwd(), "node_modules", ".bin", binName);
 if (!fs.existsSync(binPath)) {
-  process.stderr.write("eslint가 설치되어 있지 않습니다. 프로젝트 루트에서 `npm i -D eslint`를 먼저 실행해 주세요.\n");
+  process.stderr.write("eslint가 설치되어 있지 않습니다. 프로젝트 루트에서 `npm i -D eslint typescript@^5 typescript-eslint`를 먼저 실행해 주세요.\n");
   process.exit(2);
 }
 
